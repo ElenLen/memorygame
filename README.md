@@ -1,7 +1,14 @@
-# Getting Started with Create React App
+# Игра "Memory Game" на React
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Игра создана в каестве ознакомления с особенностями фреймворка React.
 
+Цель игры:
+
+Найти 2 одинаковые карточки за меньшее количество ходов
+
+<img width="616" height="755" alt="image" src="https://github.com/user-attachments/assets/2650acba-d6df-46f4-877b-bf17e7551305" />
+
+<!--
 ## Available Scripts
 
 In the project directory, you can run:
@@ -68,3 +75,5 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+-->
